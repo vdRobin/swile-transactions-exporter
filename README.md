@@ -12,3 +12,7 @@ This script is designed to extract your Swile transactions directly in your brow
 6. Type the command swileScroll()
 7. Wait until the program is displaying: "✅ Terminé : xx transactions. Tape swileExport()"
 8. Type the command swileExport() to download the resulted file
+
+## Disclaimer
+
+This script was created by me with the help of Claude. I will improve it as much as possible but at the moment it's a V0
